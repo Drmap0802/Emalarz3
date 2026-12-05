@@ -1,0 +1,14 @@
+Zasadniczo to jest to działający emalarz tylko że nie działa na jaskrawym obiekcie a dloni
+Rystowanie robilem samemu, wykrywanie robilem z hidnduesem
+https://www.youtube.com/watch?v=GnZKFg58_5o
+link do filmu z którym to zrobiłem
+
+pozniej dodam dokumentacje by było łatwiej zrobić sprawozdanie, ale zasadniczo to gotowy projekt
+na razie jest tylko kilka komentarzy w kodzie
+
+Jak chcesz to prztestuj:
+kod śledzi czubek palca wskazującego pierwszej dłoni w ramce
+q - zamyka okno
+c - czyści obraz
+
+have fun
