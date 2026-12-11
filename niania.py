@@ -13,3 +13,5 @@ while cap.isOpened():
     if key == ord('q'):
         break
 
+cv2.destroyAllWindows()
+cap.release()
