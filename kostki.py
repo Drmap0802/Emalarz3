@@ -4,8 +4,8 @@ import numpy as np
 cap = cv2.VideoCapture(0)
 
 MIN_AREA = 30
-MAX_AREA = 1500
-MIN_CIRC = 0.75
+MAX_AREA = 200
+MIN_CIRC = 0.80
 
 def detect(frame):
     gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
@@ -34,9 +34,9 @@ while cap.isOpened():
     count, mask, dots = detect(frame)
     cv2.drawContours(frame, dots, -1, (0, 255, 0), 2)
     cv2.putText(frame, f"Kropki: {count}", (10, 30),
-                cv2.FONT_ITALIC, 1, (0, 0, 255), 3)
+                cv2.FONT_ITALIC, 1, (0, 0, 199), 3)
 
-    cv2.imshow("feed", cv2.resize(frame, (1280, 720)))
+    cv2.imshow("feed", frame)
     cv2.imshow("maska", mask)
 
     if cv2.waitKey(1) == ord('q'):
